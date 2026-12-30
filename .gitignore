@@ -1,0 +1,33 @@
+# IDE and Developpement Environement
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Environement Variables
+*.env
+*.env.local
+
+# Python Generated Files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Jupyter Generated Files
+.ipynb_checkpoints/*
+.jupyter/
+.jupyter_ystore.db
+
+# Log Files
+*.log
